@@ -1,7 +1,7 @@
 {
-  "date_iso": "2026-12-15",
-  "date_label": "Martes, 15 de diciembre de 2026",
-  "generated_at_utc": "2026-12-15T11:46:14.093300Z",
+  "date_iso": "2026-12-16",
+  "date_label": "Miércoles, 16 de diciembre de 2026",
+  "generated_at_utc": "2026-12-16T07:14:25.674053Z",
   "signs": [
     {
       "id": "aries",
@@ -78,14 +78,14 @@
   ],
   "readings": {
     "aries": {
-      "quote": "Un paso pequeño y honesto vale más que un salto dudoso.",
-      "amor": "La ternura de hoy siembra confianza para las semanas que vienen.",
-      "trabajo": "Es buen día para actualizar algo que llevaba tiempo desactualizado.",
-      "salud": "Una caminata corta ordena mejor la cabeza que quedarte quieto pensando.",
-      "numero": 28,
+      "quote": "La claridad llega cuando dejas de forzar la respuesta.",
+      "amor": "Hoy conviene decir lo que sientes antes de que se acumule en silencio.",
+      "trabajo": "Una charla directa con un colega destraba más de lo que esperas.",
+      "salud": "Tu cuerpo agradece hoy una pausa sin pantallas, aunque sea breve.",
+      "numero": 22,
       "color": {
-        "name": "Violeta",
-        "hex": "#7c5cbf"
+        "name": "Azul noche",
+        "hex": "#3b4f7a"
       },
       "compatible": {
         "id": "tauro",
@@ -94,14 +94,14 @@
       }
     },
     "tauro": {
-      "quote": "Confía en que lo que construyes hoy no se ve completo todavía.",
-      "amor": "Una charla honesta hoy vale más que semanas de indirectas.",
-      "trabajo": "Conviene cerrar un pendiente antes de abrir uno nuevo.",
-      "salud": "Hoy es buen día para revisar una molestia que llevas ignorando.",
-      "numero": 55,
+      "quote": "El equilibrio de hoy no está en hacer más, sino en soltar algo.",
+      "amor": "Es buen momento para preguntar en vez de asumir en tus relaciones.",
+      "trabajo": "Una propuesta tuya llama la atención de quien menos esperabas.",
+      "salud": "Conviene cerrar el día sin pantallas un rato antes de dormir.",
+      "numero": 19,
       "color": {
-        "name": "Dorado",
-        "hex": "#b8873a"
+        "name": "Coral",
+        "hex": "#c96a56"
       },
       "compatible": {
         "id": "escorpio",
@@ -110,14 +110,14 @@
       }
     },
     "geminis": {
-      "quote": "La claridad llega cuando dejas de forzar la respuesta.",
-      "amor": "Tu independencia y tu vida en pareja piden un equilibrio más justo hoy.",
-      "trabajo": "Conviene revisar números antes de comprometerte con algo nuevo.",
-      "salud": "Hoy tu mente descansa más caminando que quedándote quieto dándole vueltas.",
-      "numero": 4,
+      "quote": "El equilibrio de hoy no está en hacer más, sino en soltar algo.",
+      "amor": "Un mensaje corto y honesto hoy abre una puerta que llevaba tiempo cerrada.",
+      "trabajo": "Conviene escuchar antes de corregir en una situación laboral hoy.",
+      "salud": "Una respiración profunda antes de reaccionar te cuida más de lo que crees.",
+      "numero": 60,
       "color": {
-        "name": "Violeta",
-        "hex": "#7c5cbf"
+        "name": "Marfil",
+        "hex": "#c9bfa4"
       },
       "compatible": {
         "id": "cancer",
@@ -126,62 +126,46 @@
       }
     },
     "cancer": {
-      "quote": "El universo susurra antes de hablar en voz alta.",
-      "amor": "Una conversación pendiente encuentra por fin el momento correcto para salir.",
-      "trabajo": "Una idea que traías rondando encuentra hoy el momento de ponerse en marcha.",
-      "salud": "Hoy tu mente descansa más caminando que quedándote quieto dándole vueltas.",
-      "numero": 19,
+      "quote": "Lo urgente rara vez es lo importante; hoy conviene recordarlo.",
+      "amor": "Es un buen día para reparar un pequeño malentendido antes de que crezca.",
+      "trabajo": "Una charla directa con un colega destraba más de lo que esperas.",
+      "salud": "Hoy es buen día para revisar una molestia que llevas ignorando.",
+      "numero": 13,
       "color": {
-        "name": "Marfil",
-        "hex": "#c9bfa4"
+        "name": "Terracota",
+        "hex": "#c1673f"
       },
       "compatible": {
-        "id": "escorpio",
-        "name": "Escorpio",
-        "glyph": "♏"
+        "id": "sagitario",
+        "name": "Sagitario",
+        "glyph": "♐"
       }
     },
     "leo": {
-      "quote": "El silencio de hoy tiene más respuestas que el ruido de ayer.",
-      "amor": "Alguien nota tu esfuerzo aunque no lo diga en voz alta.",
-      "trabajo": "Tu enfoque hoy se beneficia de una pausa breve a media tarde.",
-      "salud": "Conviene no minimizar el cansancio acumulado de la semana.",
-      "numero": 37,
+      "quote": "La intuición de hoy habla bajito; conviene no interrumpirla.",
+      "amor": "Hoy te conviene escuchar más de lo que hablas en tus vínculos cercanos.",
+      "trabajo": "Conviene revisar números antes de comprometerte con algo nuevo.",
+      "salud": "Tu ánimo mejora hoy con luz natural más que con estímulos artificiales.",
+      "numero": 95,
       "color": {
-        "name": "Terracota",
-        "hex": "#c1673f"
+        "name": "Azul noche",
+        "hex": "#3b4f7a"
       },
       "compatible": {
-        "id": "capricornio",
-        "name": "Capricornio",
-        "glyph": "♑"
+        "id": "aries",
+        "name": "Aries",
+        "glyph": "♈"
       }
     },
     "virgo": {
-      "quote": "Hoy conviene medir las palabras tanto como las acciones.",
-      "amor": "Hoy alguien valora más tu tiempo que tus regalos.",
-      "trabajo": "Conviene documentar hoy algo que solo tienes en la cabeza.",
-      "salud": "Hoy el cuerpo pide ternura, no exigencia.",
-      "numero": 91,
-      "color": {
-        "name": "Dorado",
-        "hex": "#b8873a"
-      },
-      "compatible": {
-        "id": "libra",
-        "name": "Libra",
-        "glyph": "♎"
-      }
-    },
-    "libra": {
-      "quote": "Lo urgente rara vez es lo importante; hoy conviene recordarlo.",
+      "quote": "Hoy es un buen día para confiar en tu propio ritmo.",
       "amor": "Un gesto espontáneo vale más que uno planeado con exceso.",
-      "trabajo": "Es buen momento para pedir ayuda en vez de cargar todo solo.",
-      "salud": "El estrés de hoy baja más con aire libre que con pantallas.",
-      "numero": 51,
+      "trabajo": "Es buen día para actualizar algo que llevaba tiempo desactualizado.",
+      "salud": "Una postura cuidada hoy evita una molestia acumulada mañana.",
+      "numero": 80,
       "color": {
-        "name": "Dorado",
-        "hex": "#b8873a"
+        "name": "Terracota",
+        "hex": "#c1673f"
       },
       "compatible": {
         "id": "capricornio",
@@ -189,15 +173,31 @@
         "glyph": "♑"
       }
     },
-    "escorpio": {
-      "quote": "El silencio de hoy tiene más respuestas que el ruido de ayer.",
-      "amor": "Una disculpa sincera de hoy repara más de lo que imaginas.",
-      "trabajo": "Hoy es buen día para poner límites claros en tu carga de trabajo.",
-      "salud": "Una risa genuina hoy hace más por tu ánimo que cualquier pendiente resuelto.",
-      "numero": 3,
+    "libra": {
+      "quote": "Lo que hoy parece obstáculo, mañana se ve como desvío necesario.",
+      "amor": "Es un buen día para reparar un pequeño malentendido antes de que crezca.",
+      "trabajo": "Hoy alguien reconoce un esfuerzo que hiciste sin buscar aplausos.",
+      "salud": "Una conversación pendiente que te pesa también pesa en el cuerpo; suéltala hoy.",
+      "numero": 67,
       "color": {
-        "name": "Terracota",
-        "hex": "#c1673f"
+        "name": "Dorado",
+        "hex": "#b8873a"
+      },
+      "compatible": {
+        "id": "acuario",
+        "name": "Acuario",
+        "glyph": "♒"
+      }
+    },
+    "escorpio": {
+      "quote": "La paciencia de hoy es la ventaja de mañana.",
+      "amor": "Alguien nota tu esfuerzo aunque no lo diga en voz alta.",
+      "trabajo": "Tu enfoque hoy se beneficia de una pausa breve a media tarde.",
+      "salud": "Hoy es buen momento para retomar el agua antes que el café.",
+      "numero": 97,
+      "color": {
+        "name": "Coral",
+        "hex": "#c96a56"
       },
       "compatible": {
         "id": "piscis",
@@ -206,30 +206,30 @@
       }
     },
     "sagitario": {
-      "quote": "El equilibrio de hoy no está en hacer más, sino en soltar algo.",
-      "amor": "Hoy te conviene escuchar más de lo que hablas en tus vínculos cercanos.",
-      "trabajo": "Una reunión que temías resulta más sencilla de lo previsto.",
-      "salud": "Una postura cuidada hoy evita una molestia acumulada mañana.",
-      "numero": 61,
+      "quote": "Lo que hoy parece obstáculo, mañana se ve como desvío necesario.",
+      "amor": "Conviene celebrar lo bueno de un vínculo antes de enfocarte en lo que falta.",
+      "trabajo": "Una tarea aburrida de hoy abre camino a algo más interesante mañana.",
+      "salud": "El cuerpo pide movimiento suave, no exigencia extrema, hoy.",
+      "numero": 50,
       "color": {
-        "name": "Dorado",
-        "hex": "#b8873a"
+        "name": "Azul noche",
+        "hex": "#3b4f7a"
       },
       "compatible": {
-        "id": "cancer",
-        "name": "Cáncer",
-        "glyph": "♋"
+        "id": "libra",
+        "name": "Libra",
+        "glyph": "♎"
       }
     },
     "capricornio": {
-      "quote": "Confía en que lo que construyes hoy no se ve completo todavía.",
-      "amor": "Alguien nota tu esfuerzo aunque no lo diga en voz alta.",
-      "trabajo": "Una pausa para pensar rinde más que una hora de trabajo apurado.",
-      "salud": "El cuerpo pide hoy más descanso del que sueles darle.",
-      "numero": 56,
+      "quote": "Cuidar los detalles pequeños hoy evita corregir errores grandes después.",
+      "amor": "Tu manera de escuchar hoy es el regalo más grande que puedes dar.",
+      "trabajo": "Conviene documentar hoy algo que solo tienes en la cabeza.",
+      "salud": "Conviene bajar el ritmo antes de que el cansancio decida por ti.",
+      "numero": 4,
       "color": {
-        "name": "Marfil",
-        "hex": "#c9bfa4"
+        "name": "Ámbar",
+        "hex": "#c98a2e"
       },
       "compatible": {
         "id": "virgo",
@@ -238,14 +238,14 @@
       }
     },
     "acuario": {
-      "quote": "El silencio de hoy tiene más respuestas que el ruido de ayer.",
-      "amor": "Una señal pequeña de alguien especial merece tu atención completa.",
-      "trabajo": "Una crítica que recibes hoy tiene más de útil que de incómoda.",
-      "salud": "Hidratarte más de lo habitual te cae bien hoy.",
-      "numero": 26,
+      "quote": "Un paso pequeño y honesto vale más que un salto dudoso.",
+      "amor": "Tu presencia tranquila hoy es lo que alguien más necesita, sin decirlo.",
+      "trabajo": "Una idea que traías rondando encuentra hoy el momento de ponerse en marcha.",
+      "salud": "Hoy el cuerpo pide ternura, no exigencia.",
+      "numero": 23,
       "color": {
-        "name": "Terracota",
-        "hex": "#c1673f"
+        "name": "Violeta",
+        "hex": "#7c5cbf"
       },
       "compatible": {
         "id": "geminis",
@@ -254,19 +254,19 @@
       }
     },
     "piscis": {
-      "quote": "El equilibrio de hoy no está en hacer más, sino en soltar algo.",
-      "amor": "No fuerces una respuesta emocional que todavía no está lista.",
-      "trabajo": "Una pausa para pensar rinde más que una hora de trabajo apurado.",
-      "salud": "El cuerpo pide hoy más descanso del que sueles darle.",
-      "numero": 59,
+      "quote": "Un día ordenado empieza por soltar una sola cosa innecesaria.",
+      "amor": "Una disculpa sincera de hoy repara más de lo que imaginas.",
+      "trabajo": "Tu creatividad de hoy resuelve algo que la lógica no pudo sola.",
+      "salud": "Conviene no minimizar el cansancio acumulado de la semana.",
+      "numero": 50,
       "color": {
-        "name": "Dorado",
-        "hex": "#b8873a"
+        "name": "Coral",
+        "hex": "#c96a56"
       },
       "compatible": {
-        "id": "libra",
-        "name": "Libra",
-        "glyph": "♎"
+        "id": "escorpio",
+        "name": "Escorpio",
+        "glyph": "♏"
       }
     }
   }
